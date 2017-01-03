@@ -1,0 +1,1 @@
+1. [What is hard negative mining? And how is it helpful in doing that while training classifiers?](https://www.reddit.com/r/computervision/comments/2ggc5l/what_is_hard_negative_mining_and_how_is_it/)
